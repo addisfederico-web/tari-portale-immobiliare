@@ -294947,7 +294947,7 @@
    "comune": "ALBA",
    "data_atto": "16/06/2021",
    "data_pubblicazione": "16/09/2021",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "298977_CIMUNIC-12cn21a124d.pdf",
    "note": "",
    "numero_atto": "34",
@@ -294957,8 +294957,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080532ce2&nome=298977_CIMUNIC-12cn21a124d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080532f7a&nome=298977_CIMUNIC-12cn21a124AM.pdf"
   },
   "R|2021|A124|298978_CIMUNIC-12cn21a124d.pdf": {
    "altri_allegati": "",
@@ -294967,7 +294967,7 @@
    "comune": "ALBA",
    "data_atto": "30/06/2021",
    "data_pubblicazione": "16/09/2021",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "298978_CIMUNIC-12cn21a124d.pdf",
    "note": "",
    "numero_atto": "49",
@@ -294977,8 +294977,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080532cf4&nome=298978_CIMUNIC-12cn21a124d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080532ce3&nome=298978_CIMUNIC-12cn21a124AM.pdf"
   },
   "R|2021|A124|301717_CIMUNIC-12cn21a124d.pdf": {
    "altri_allegati": "",
@@ -295027,7 +295027,7 @@
    "comune": "ALBA",
    "data_atto": "26/02/2021",
    "data_pubblicazione": "02/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "452276_CIMUNIC-12cn21a124d.pdf",
    "note": "",
    "numero_atto": "5",
@@ -295037,8 +295037,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cc8f89&nome=452276_CIMUNIC-12cn21a124d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cc8f88&nome=452276_CIMUNIC-12cn21a124AM.pdf"
   },
   "R|2021|A124|452287_CIMUNIC-12cn21a124d.pdf": {
    "altri_allegati": "",
