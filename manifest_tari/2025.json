@@ -173307,7 +173307,7 @@
    "comune": "SENIGALLIA",
    "data_atto": "09/12/2024",
    "data_pubblicazione": "05/02/2025",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "367445_DIMUNIC-10an25i608d.pdf",
    "note": "",
    "numero_atto": "264",
@@ -173317,7 +173317,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308077629d&nome=367445_DIMUNIC-10an25i608d.pdf",
    "url_variante_am": ""
   },
   "D|2025|I608|373776_DIMUNIC-10an25i608d.pdf": {
@@ -173327,17 +173327,17 @@
    "comune": "SENIGALLIA",
    "data_atto": "30/04/2025",
    "data_pubblicazione": "16/06/2025",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "373776_DIMUNIC-10an25i608d.pdf",
    "note": "",
    "numero_atto": "27",
    "provincia": "AN",
    "regione": "Marche",
    "tributo": "TARI",
-   "url_allegato_at1": "",
-   "url_allegato_at2": "",
-   "url_allegato_at3": "",
-   "url_documento": "",
+   "url_allegato_at1": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080838dc5&nome=373776_DIMUNIC-10an25i608d-at1.pdf",
+   "url_allegato_at2": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080838dc6&nome=373776_DIMUNIC-10an25i608d-at2.pdf",
+   "url_allegato_at3": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080839171&nome=373776_DIMUNIC-10an25i608d-at3.pdf",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080839163&nome=373776_DIMUNIC-10an25i608d.pdf",
    "url_variante_am": ""
   },
   "D|2025|I608|373779_DIMUNIC-10an25i608d.pdf": {
@@ -173347,17 +173347,17 @@
    "comune": "SENIGALLIA",
    "data_atto": "30/04/2025",
    "data_pubblicazione": "17/06/2025",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "373779_DIMUNIC-10an25i608d.pdf",
    "note": "",
    "numero_atto": "26",
    "provincia": "AN",
    "regione": "Marche",
    "tributo": "TARI",
-   "url_allegato_at1": "",
+   "url_allegato_at1": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080839173&nome=373779_DIMUNIC-10an25i608d-at1.pdf",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308083917a&nome=373779_DIMUNIC-10an25i608d.pdf",
    "url_variante_am": ""
   },
   "D|2025|I608|433047_DIMUNIC-10an25i608d.pdf": {
@@ -173367,7 +173367,7 @@
    "comune": "SENIGALLIA",
    "data_atto": "09/12/2024",
    "data_pubblicazione": "23/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "433047_DIMUNIC-10an25i608d.pdf",
    "note": "",
    "numero_atto": "262",
@@ -173377,7 +173377,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7d837&nome=433047_DIMUNIC-10an25i608d.pdf",
    "url_variante_am": ""
   },
   "D|2025|I609|370757_DIMUNIC-14or25i609d.pdf": {
@@ -253227,7 +253227,7 @@
    "comune": "SENIGALLIA",
    "data_atto": "30/12/2024",
    "data_pubblicazione": "05/02/2025",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "367450_CIMUNIC-10an25i608d.pdf",
    "note": "",
    "numero_atto": "120",
@@ -253237,8 +253237,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080776347&nome=367450_CIMUNIC-10an25i608d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308077633f&nome=367450_CIMUNIC-10an25i608AM.pdf"
   },
   "R|2025|I608|373780_CIMUNIC-10an25i608d.pdf": {
    "altri_allegati": "",
@@ -253247,7 +253247,7 @@
    "comune": "SENIGALLIA",
    "data_atto": "30/04/2025",
    "data_pubblicazione": "16/06/2025",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "373780_CIMUNIC-10an25i608d.pdf",
    "note": "",
    "numero_atto": "26",
@@ -253257,8 +253257,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308083928d&nome=373780_CIMUNIC-10an25i608d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230808392a8&nome=373780_CIMUNIC-10an25i608AM.pdf"
   },
   "R|2025|I608|378304_CIMUNIC-10an25i608d.pdf": {
    "altri_allegati": "",
@@ -253287,7 +253287,7 @@
    "comune": "SENIGALLIA",
    "data_atto": "26/09/2025",
    "data_pubblicazione": "10/11/2025",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "382301_CIMUNIC-10an25i608d.pdf",
    "note": "",
    "numero_atto": "74",
@@ -253297,8 +253297,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080a914c1&nome=382301_CIMUNIC-10an25i608d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080a914c4&nome=382301_CIMUNIC-10an25i608AM.pdf"
   },
   "R|2025|I608|402299_CIMUNIC-10an25i608d.pdf": {
    "altri_allegati": "",
